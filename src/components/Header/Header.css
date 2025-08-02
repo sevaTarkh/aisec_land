@@ -1,0 +1,30 @@
+.header {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 1rem 2rem;
+  background: linear-gradient(to bottom, #0a0a2a, #1a0033);
+}
+
+
+.nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav_element {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav_element:hover {
+  color: #007bff;
+  cursor: pointer;
+}
+
+.logo {
+  height: 40px;
+  object-fit: contain;
+}
